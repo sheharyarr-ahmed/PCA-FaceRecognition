@@ -1,0 +1,31 @@
+============================================================
+Task 1: Wine Dataset - PCA Results
+============================================================
+
+Dataset Information:
+  - Samples: 178
+  - Original Features: 13
+  - Classes: 3
+  - Class Names: class_0, class_1, class_2
+
+PCA Results:
+  - Reduced to: 3 principal components
+  - PC1 variance explained: 36.20%
+  - PC2 variance explained: 19.21%
+  - PC3 variance explained: 11.12%
+  - Total variance captured: 66.53%
+
+Feature Names (Original 13 features):
+  1. alcohol
+  2. malic_acid
+  3. ash
+  4. alcalinity_of_ash
+  5. magnesium
+  6. total_phenols
+  7. flavanoids
+  8. nonflavanoid_phenols
+  9. proanthocyanins
+  10. color_intensity
+  11. hue
+  12. od280/od315_of_diluted_wines
+  13. proline

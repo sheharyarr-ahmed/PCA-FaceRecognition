@@ -1,0 +1,22 @@
+============================================================
+Task 1: IRIS Dataset - PCA Results
+============================================================
+
+Dataset Information:
+  - Samples: 150
+  - Original Features: 4
+  - Classes: 3
+  - Class Names: setosa, versicolor, virginica
+
+PCA Results:
+  - Reduced to: 3 principal components
+  - PC1 variance explained: 72.96%
+  - PC2 variance explained: 22.85%
+  - PC3 variance explained: 3.67%
+  - Total variance captured: 99.48%
+
+Feature Names (Original 4 features):
+  1. sepal length (cm)
+  2. sepal width (cm)
+  3. petal length (cm)
+  4. petal width (cm)

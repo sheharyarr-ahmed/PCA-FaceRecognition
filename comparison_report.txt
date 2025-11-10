@@ -1,0 +1,39 @@
+================================================================================
+Task 1: PCA 3D Visualization - COMPARISON REPORT
+================================================================================
+
+WINE DATASET
+----------------------------------------
+Samples: 178
+Features: 13 (chemical analysis)
+Classes: 3 wine cultivars
+PC1 variance: 36.20%
+PC2 variance: 19.21%
+PC3 variance: 11.12%
+Total variance: 66.53%
+Reduction: 13 → 3 (76.9% smaller)
+
+IRIS DATASET
+----------------------------------------
+Samples: 150
+Features: 4 (flower measurements)
+Classes: 3 flower species
+PC1 variance: 72.96%
+PC2 variance: 22.85%
+PC3 variance: 3.67%
+Total variance: 99.48%
+Reduction: 4 → 3 (25.0% smaller)
+
+RECOMMENDATION
+----------------------------------------
+Wine Dataset is RECOMMENDED for assignment because:
+✓ More features (13 vs 4) - better demonstrates PCA power
+✓ Greater dimensionality reduction (76.9% vs 25.0%)
+✓ More realistic real-world application
+✓ Still captures high variance with 3 components
+
+IRIS Dataset advantages:
+✓ Classic, well-known dataset
+✓ Captures 99.5% variance (nearly perfect)
+✓ Simpler to explain
+✓ Very clear class separation
